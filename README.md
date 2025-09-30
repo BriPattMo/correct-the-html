@@ -1,3 +1,6 @@
+# Assignment had been completed prior and noted to not have changes.
+
+
 # Introduction to Programming Exercise - Correct the HTML
 
 ## Overview
